@@ -1,0 +1,1 @@
+const t="metamiku-scene-enabled",n="metamiku:scene-toggle";function c(){if(typeof window>"u")return!0;try{return localStorage.getItem(t)!=="false"}catch{return!0}}function o(e){try{localStorage.setItem(t,String(e))}catch{}document.documentElement.dataset.scene=e?"on":"off",window.dispatchEvent(new CustomEvent(n,{detail:{enabled:e}}))}export{n as S,c as g,o as s};

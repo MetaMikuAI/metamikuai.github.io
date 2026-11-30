@@ -1,232 +1,79 @@
-<!DOCTYPE html><html lang="zh-CN" class="bg-(--page-bg) text-[14px] md:text-[16px]" data-wallpaper-mode="none" data-theme-variant="metamiku" style="--card-transparent-opacity: 0.5;; --configHue: 280;--page-width: 100rem;" data-astro-cid-sckkx6r4> <head><meta charset="UTF-8"><script data-swup-ignore-script defer src="https://stats.metamiku.com/script.js" data-website-id="ed71703e-e6e3-4050-bfe4-f3b7dd60fc0c" data-domains="metamiku.com" data-auto-pageview="false" data-exclude-search="true" data-exclude-hash="true" data-track-outbound-links="true"></script> <script type="module" src="/_astro/UmamiAnalytics.astro_astro_type_script_index_0_lang.BTr9IAsh.js"></script><title>搜索 - MetaMiku</title><meta name="description" content="A small white room — reverse engineering notes, tooling, and quiet frontends."><meta name="keywords" content="MetaMiku, il2cpp, reverse engineering, Unity, blog"><meta name="author" content="MetaMiku"><meta property="og:site_name" content="MetaMiku"><meta property="og:url" content="https://metamiku.com/search/"><meta property="og:title" content="搜索 - MetaMiku"><meta property="og:description" content="A small white room — reverse engineering notes, tooling, and quiet frontends."><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta property="twitter:url" content="https://metamiku.com/search/"><meta name="twitter:title" content="搜索 - MetaMiku"><meta name="twitter:description" content="A small white room — reverse engineering notes, tooling, and quiet frontends."><meta name="viewport" content="width=device-width"><meta name="generator" content="Astro v6.4.4"><link rel="icon" href="/favicon/favicon.ico"><link rel="preload" href="/_astro/inter-latin-wght-normal.Dx4kXJAl.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/_astro/jetbrains-mono-latin-wght-normal.B9CIFXIH.woff2" as="font" type="font/woff2" crossorigin><link rel="alternate" type="application/rss+xml" title="MetaMiku" href="https://metamiku.com/rss.xml"><link rel="stylesheet" href="/_astro/MainGridLayout.BKKMgOq5.css">
-<style>.inline-icon.svelte-ktjbt7 svg{width:1em;height:1em;display:inline-block;vertical-align:middle;fill:currentColor}mark{background:transparent;color:var(--primary);font-weight:600;padding:0 .1em}
-</style>
-<link rel="stylesheet" href="/_astro/Layout.DAIBKgVv.css"><script type="module" src="/_astro/page.C7GMktkb.js"></script></head> <body class="min-h-screen sticky-navbar no-banner-layout wallpaper-initialized" data-astro-cid-sckkx6r4 style="--configHue: 280;--page-width: 100rem;"> <style>astro-island,astro-slot,astro-static-slot{display:contents}</style><script>(()=>{var e=async t=>{await(await t())()};(self.Astro||(self.Astro={})).only=e;window.dispatchEvent(new Event("astro:only"));})();</script><script>(()=>{var g=Object.defineProperty;var w=(c,s,d)=>s in c?g(c,s,{enumerable:!0,configurable:!0,writable:!0,value:d}):c[s]=d;var l=(c,s,d)=>w(c,typeof s!="symbol"?s+"":s,d);var E=new Set(["__proto__","constructor","prototype"]);{let c={0:t=>y(t),1:t=>d(t),2:t=>new RegExp(t),3:t=>new Date(t),4:t=>new Map(d(t)),5:t=>new Set(d(t)),6:t=>BigInt(t),7:t=>new URL(t),8:t=>new Uint8Array(t),9:t=>new Uint16Array(t),10:t=>new Uint32Array(t),11:t=>Number.POSITIVE_INFINITY*t},s=t=>{let[p,e]=t;return p in c?c[p](e):void 0},d=t=>t.map(s),y=t=>typeof t!="object"||t===null?t:Object.fromEntries(Object.entries(t).map(([p,e])=>[p,s(e)]));class f extends HTMLElement{constructor(){super(...arguments);l(this,"Component");l(this,"hydrator");l(this,"hydrate",async()=>{var b;if(!this.hydrator||!this.isConnected)return;let e=(b=this.parentElement)==null?void 0:b.closest("astro-island[ssr]");if(e){e.addEventListener("astro:hydrate",this.hydrate,{once:!0});return}let n=this.querySelectorAll("astro-slot"),r={},i=this.querySelectorAll("template[data-astro-template]");for(let o of i){let a=o.closest(this.tagName);a!=null&&a.isSameNode(this)&&(r[o.getAttribute("data-astro-template")||"default"]=o.innerHTML,o.remove())}for(let o of n){let a=o.closest(this.tagName);a!=null&&a.isSameNode(this)&&(r[o.getAttribute("name")||"default"]=o.innerHTML)}let u;try{u=this.hasAttribute("props")?y(JSON.parse(this.getAttribute("props"))):{}}catch(o){let a=this.getAttribute("component-url")||"<unknown>",v=this.getAttribute("component-export");throw v&&(a+=` (export ${v})`),console.error(`[hydrate] Error parsing props for component ${a}`,this.getAttribute("props"),o),o}let h;await this.hydrator(this)(this.Component,u,r,{client:this.getAttribute("client")}),this.removeAttribute("ssr"),this.dispatchEvent(new CustomEvent("astro:hydrate"))});l(this,"unmount",()=>{this.isConnected||this.dispatchEvent(new CustomEvent("astro:unmount"))})}disconnectedCallback(){document.removeEventListener("astro:after-swap",this.unmount),document.addEventListener("astro:after-swap",this.unmount,{once:!0})}connectedCallback(){if(!this.hasAttribute("await-children")||document.readyState==="interactive"||document.readyState==="complete")this.childrenConnectedCallback();else{let e=()=>{document.removeEventListener("DOMContentLoaded",e),n.disconnect(),this.childrenConnectedCallback()},n=new MutationObserver(()=>{var r;((r=this.lastChild)==null?void 0:r.nodeType)===Node.COMMENT_NODE&&this.lastChild.nodeValue==="astro:end"&&(this.lastChild.remove(),e())});n.observe(this,{childList:!0}),document.addEventListener("DOMContentLoaded",e)}}async childrenConnectedCallback(){let e=this.getAttribute("before-hydration-url");e&&await import(e),this.start()}getRetryImportUrl(e){let n=new URL(e,document.baseURI),r=`astro-retry=${Date.now()}`,i=n.hash.replace(/^#/,"");return n.hash=i?`${i}&${r}`:r,n.toString()}async importWithRetry(e){try{return await import(e)}catch(n){return await new Promise(r=>setTimeout(r,1e3)),import(this.getRetryImportUrl(e))}}handleHydrationError(e){let n=this.getAttribute("component-url"),r=new CustomEvent("astro:hydration-error",{cancelable:!0,bubbles:!0,composed:!0,detail:{error:e,componentUrl:n}});this.dispatchEvent(r)&&console.error(`[astro-island] Error hydrating ${n}`,e)}async start(){let e=JSON.parse(this.getAttribute("opts")),n=this.getAttribute("client");if(Astro[n]===void 0){window.addEventListener(`astro:${n}`,()=>this.start(),{once:!0});return}try{await Astro[n](async()=>{let r=this.getAttribute("renderer-url");try{let[i,{default:u}]=await Promise.all([this.importWithRetry(this.getAttribute("component-url")),r?this.importWithRetry(r):Promise.resolve({default:()=>()=>{}})]),h=this.getAttribute("component-export")||"default";if(h.includes(".")){this.Component=i;for(let m of h.split(".")){if(E.has(m)||!this.Component||typeof this.Component!="object"&&typeof this.Component!="function"||!Object.hasOwn(this.Component,m))throw new Error(`Invalid component export path: ${h}`);this.Component=this.Component[m]}}else{if(E.has(h))throw new Error(`Invalid component export path: ${h}`);this.Component=i[h]}return this.hydrator=u,this.hydrate}catch(i){return this.handleHydrationError(i),()=>{}}},e,this)}catch(r){this.handleHydrationError(r)}}attributeChangedCallback(){this.hydrate()}}l(f,"observedAttributes",["props"]),customElements.get("astro-island")||customElements.define("astro-island",f)}})();</script><astro-island uid="Z1vmDQ3" component-url="/_astro/MetamikuShell.DJKxm1ma.js" component-export="MetamikuShell" renderer-url="/_astro/client.DEnFLb7Z.js" props="{&quot;postListPath&quot;:[0,&quot;/archive/&quot;],&quot;data-astro-cid-sckkx6r4&quot;:[0,true]}" ssr client="only" opts="{&quot;name&quot;:&quot;MetamikuShell&quot;,&quot;value&quot;:&quot;react&quot;}"></astro-island> <div class="myspine-spine-widget" style="z-index: 999999;" aria-hidden="true"></div><script>(function(){const myspineRuntimeConfig = {"spineDir":"/spine_models/","models":[{"name":"miku_night/","skin":"default","atlas":"sekai.atlas","skeleton":"sekai.skel"}],"styles":{"widget":{"width":"200px","height":"200px","left":"10px","bottom":"10px"},"voiceText":{"color":"#e6e6e6"}},"behaviors":{"start":{"animation":"n_general_walk_01_f","voice":"","text":"Ohhhhh好耶"},"idle":{"maxMinutes":1,"animations":[{"name":"w_pure_joy02_f","loop":false},{"name":"w_pure_joy02_f","loop":false}],"voices":[{"voice":"","text":"不买立省百分百"}]},"interact":{"maxPlaySec":3,"animations":[{"name":"w_pure_joy02_f","loop":false},{"name":"w_cute_doubt01_f","loop":false},{"name":"w_cute_listen01_f","loop":false}],"voices":[{"voice":"","text":"既见未来，为何不buy"}]}},"zIndex":999999};
-const spineWidgetJs = "/js/myspine/spine-widget.js";
-const spineBinaryJs = "/js/myspine/spine-skeleton-binary.js";
-const myspineJs = "/js/myspine/myspine.js";
-
-			(function () {
-				function loadScript(src) {
-					return new Promise(function (resolve, reject) {
-						var existing = document.querySelector(
-							'script[src="' + src + '"]',
-						);
-						if (existing) {
-							resolve();
-							return;
-						}
-						var script = document.createElement("script");
-						script.src = src;
-						script.async = false;
-						script.onload = function () {
-							resolve();
-						};
-						script.onerror = function () {
-							reject(new Error("Failed to load " + src));
-						};
-						document.body.appendChild(script);
-					});
-				}
-
-				function applyTopLayerStyles(container) {
-					container.style.position = "fixed";
-					container.style.zIndex = String(myspineRuntimeConfig.zIndex);
-				}
-
-				function initMySpine() {
-					if (window.mySpineInitialized) return;
-
-					var container = document.querySelector(".myspine-spine-widget");
-					if (!container) return;
-
-					applyTopLayerStyles(container);
-
-					loadScript(spineWidgetJs)
-						.then(function () {
-							return loadScript(spineBinaryJs);
-						})
-						.then(function () {
-							return loadScript(myspineJs);
-						})
-						.then(function () {
-							if (window.mySpineInitialized || typeof MySpine !== "function") {
-								return;
-							}
-							window.mySpineInstance = new MySpine(myspineRuntimeConfig);
-							window.mySpineInitialized = true;
-							applyTopLayerStyles(container);
-						})
-						.catch(function (error) {
-							console.error("[MySpine] init failed:", error);
-						});
-				}
-
-				// 模型约 2MB：窄屏和省流量模式不加载，其余等页面加载完、浏览器空闲时再拉取
-				var wideScreen = window.matchMedia("(min-width: 768px)");
-				var saveData = navigator.connection && navigator.connection.saveData;
-
-				function scheduleInit() {
-					if (window.requestIdleCallback) {
-						window.requestIdleCallback(initMySpine, { timeout: 4000 });
-					} else {
-						setTimeout(initMySpine, 1500);
+<!DOCTYPE html><html lang="zh-CN" data-scene="on"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>搜索 - MetaMiku</title><meta name="description" content="在 MetaMiku 的笔记里全文搜索。"><meta name="keywords" content="MetaMiku, il2cpp, reverse engineering, Unity, blog"><meta name="author" content="MetaMiku"><meta name="theme-color" content="#f6f4ee"><link rel="canonical" href="https://metamiku.com/search/"><link rel="icon" href="/favicon/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon/favicon-light-192.png" type="image/png" sizes="192x192"><link rel="apple-touch-icon" href="/favicon/favicon-light-180.png"><link rel="alternate" type="application/rss+xml" title="MetaMiku" href="/rss.xml"><link rel="sitemap" href="/sitemap-index.xml"><link rel="preload" href="/_astro/inter-latin-wght-normal.Dx4kXJAl.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/_astro/jetbrains-mono-latin-wght-normal.B9CIFXIH.woff2" as="font" type="font/woff2" crossorigin><meta property="og:site_name" content="MetaMiku"><meta property="og:type" content="website"><meta property="og:url" content="https://metamiku.com/search/"><meta property="og:title" content="搜索 - MetaMiku"><meta property="og:description" content="在 MetaMiku 的笔记里全文搜索。"><meta name="twitter:card" content="summary"><script>
+			// Before first paint: the 3D preference (CSS hides the paper sheets
+			// when off) and a shared clock so the sheets keep their phase across
+			// page loads.
+			(() => {
+				const root = document.documentElement;
+				try {
+					if (localStorage.getItem("metamiku-scene-enabled") === "false") {
+						root.dataset.scene = "off";
 					}
-				}
-
-				function onWideScreenChange() {
-					if (!wideScreen.matches) return;
-					wideScreen.removeEventListener("change", onWideScreenChange);
-					scheduleInit();
-				}
-
-				if (!saveData) {
-					if (!wideScreen.matches) {
-						wideScreen.addEventListener("change", onWideScreenChange);
-					} else if (document.readyState === "complete") {
-						scheduleInit();
-					} else {
-						window.addEventListener("load", scheduleInit, { once: true });
-					}
-				}
+				} catch {}
+				root.style.setProperty("--mm-clock", `${(Date.now() / 1000) % 86400}s`);
 			})();
-		})();</script>   <div class="absolute w-full z-30 pointer-events-none" style="top: 0; margin-top: 0;"> <div class="relative w-full xl:w-[92vw] max-w-(--page-width) mx-auto pointer-events-auto"> <div id="main-grid" class="transition duration-700 w-full left-0 right-0 grid grid-cols-1 grid-rows-[auto_1fr_auto] lg:grid-rows-[auto] mx-auto gap-4 px-2 md:px-4 mobile-no-sidebar"> <div class="col-span-1 min-w-0 overflow-hidden"> <main id="swup-container" class="transition-main">  <h1 class="sr-only">搜索</h1> <div id="content-wrapper" class="onload-animation transition-leaving">  <div class="min-h-[80vh]"> <script>(()=>{var e=async t=>{await(await t())()};(self.Astro||(self.Astro={})).load=e;window.dispatchEvent(new Event("astro:load"));})();</script><astro-island uid="Z1DtFJu" component-url="/_astro/AdvancedSearch.CMLisIUq.js" component-export="default" renderer-url="/_astro/client.svelte.Ds16GpxD.js" props="{&quot;title&quot;:[0,&quot;搜索&quot;],&quot;description&quot;:[0,&quot;&quot;]}" ssr client="load" opts="{&quot;name&quot;:&quot;AdvancedSearch&quot;,&quot;value&quot;:true}" await-children><!--[--><div class="card-base px-6 py-6 md:px-9 md:py-6 mb-4 rounded-(--radius-large)"><div class="mb-4"><div class="flex items-center gap-3 mb-3"><div class="h-8 w-8 rounded-lg bg-(--primary) flex items-center justify-center text-white dark:text-black/70"><!--[0--><span class="inline-icon inline-flex items-center justify-center text-base text-[1.5rem] svelte-ktjbt7" aria-hidden="true"><!----><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="m19.6 21l-6.3-6.3q-.75.6-1.725.95T9.5 16q-2.725 0-4.612-1.888T3 9.5t1.888-4.612T9.5 3t4.613 1.888T16 9.5q0 1.1-.35 2.075T14.7 13.3l6.3 6.3zM9.5 14q1.875 0 3.188-1.312T14 9.5t-1.312-3.187T9.5 5T6.313 6.313T5 9.5t1.313 3.188T9.5 14"/></svg><!----></span><!--]--><!----></div> <div class="text-3xl font-bold text-90">搜索</div></div> <!--[-1--><!--]--></div> <div class="relative flex"><div class="relative flex-1"><div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none"><!--[0--><span class="inline-icon inline-flex items-center justify-center text-base text-2xl text-50 svelte-ktjbt7" aria-hidden="true"><!----><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="m19.6 21l-6.3-6.3q-.75.6-1.725.95T9.5 16q-2.725 0-4.612-1.888T3 9.5t1.888-4.612T9.5 3t4.613 1.888T16 9.5q0 1.1-.35 2.075T14.7 13.3l6.3 6.3zM9.5 14q1.875 0 3.188-1.312T14 9.5t-1.312-3.187T9.5 5T6.313 6.313T5 9.5t1.313 3.188T9.5 14"/></svg><!----></span><!--]--><!----></div> <input type="text" class="block w-full p-4 pl-10 text-sm bg-transparent border border-black/10 dark:border-white/10 rounded-lg focus:ring-2 focus:ring-(--primary) focus:border-(--primary) hover:border-black/20 dark:hover:border-white/20 text-75 placeholder:opacity-50 transition-colors outline-hidden" placeholder="搜索" value=""/></div></div></div> <div class="grid grid-cols-1 gap-4"><div><!--[-1--><div class="card-base p-10 text-center text-50 rounded-(--radius-large)">请输入搜索关键词。</div><!--]--></div></div><!--]--><!--astro:end--></astro-island> </div>  </div> </main> </div> </div> </div> </div> <div class="floating-controls-container" data-astro-cid-crqbandb> <!-- 悬浮TOC按钮 --><div id="floating-toc-wrapper" class="floating-toc-wrapper" data-is-sidebar-toc-enabled="true" data-sidebar-position="both" data-show-both-sidebars-on-post="true" data-astro-cid-rzdpqib4> <div id="floating-toc-btn" class="floating-btn hide card-base flex items-center rounded-2xl overflow-hidden transition" onclick="window.toggleFloatingTOC()" data-astro-cid-eoir7dmc> <button aria-label="Table of Contents" class="h-full w-full rounded-2xl" data-astro-cid-eoir7dmc> <svg width="1em" height="1em" viewBox="0 0 24 24" class="mx-auto" data-astro-cid-eoir7dmc="true" data-icon="material-symbols:format-list-bulleted">   <symbol id="ai:material-symbols:format-list-bulleted"><path fill="currentColor" d="M9 19v-2h12v2zm0-6v-2h12v2zm0-6V5h12v2zM5 20q-.825 0-1.412-.587T3 18t.588-1.412T5 16t1.413.588T7 18t-.587 1.413T5 20m0-6q-.825 0-1.412-.587T3 12t.588-1.412T5 10t1.413.588T7 12t-.587 1.413T5 14M3.588 7.413Q3 6.825 3 6t.588-1.412T5 4t1.413.588T7 6t-.587 1.413T5 8t-1.412-.587"/></symbol><use href="#ai:material-symbols:format-list-bulleted"></use>  </svg> </button> </div> <!-- 悬浮TOC面板 - 移到 Wrapper 内部以便相对定位 --> <div id="floating-toc-panel" class="floating-toc-panel hide w-80 max-h-96 overflow-hidden rounded-2xl shadow-2xl backdrop-blur-lg border border-white/20 dark:border-white/10 md:w-80 w-[calc(100vw-2rem)] md:max-h-96 max-h-[calc(100vh-8rem)]" style="background-color: var(--card-bg-transparent);" data-astro-cid-rzdpqib4> <div class="py-2 px-4 border-b border-white/20 dark:border-white/10 sticky top-0 backdrop-blur-xs z-10" style="background-color: var(--card-bg-transparent);" data-astro-cid-rzdpqib4> <div class="flex items-center justify-between" data-astro-cid-rzdpqib4> <h3 class="text-lg font-bold text-(--primary) flex items-center gap-2" data-astro-cid-rzdpqib4> 文章目录 </h3> <button onclick="window.toggleFloatingTOC()" aria-label="Close TOC" class="btn-plain rounded-lg h-8 w-8 active:scale-90" data-astro-cid-rzdpqib4> <svg width="1em" height="1em" viewBox="0 0 24 24" class="text-lg" data-astro-cid-rzdpqib4="true" data-icon="material-symbols:close">   <symbol id="ai:material-symbols:close"><path fill="currentColor" d="M6.4 19L5 17.6l5.6-5.6L5 6.4L6.4 5l5.6 5.6L17.6 5L19 6.4L13.4 12l5.6 5.6l-1.4 1.4l-5.6-5.6z"/></symbol><use href="#ai:material-symbols:close"></use>  </svg> </button> </div> </div> <div class="toc-scroll-container p-4" data-astro-cid-rzdpqib4> <div class="toc-content" id="floating-toc-content" style="width: 100%; max-width: 100%;" data-astro-cid-rzdpqib4> <!-- TOC内容将由JavaScript动态生成 --> </div> </div> </div> </div>  <script type="module" src="/_astro/FloatingTOC.astro_astro_type_script_index_0_lang.yHfgDTcI.js"></script> <div id="back-to-comment-btn" class="floating-btn hide card-base flex items-center rounded-2xl overflow-hidden transition" onclick="scrollToCommentSection()" data-astro-cid-eoir7dmc> <button aria-label="Scroll to comments" class="h-full w-full rounded-2xl" data-astro-cid-eoir7dmc> <svg width="1em" height="1em" viewBox="0 0 24 24" class="mx-auto" data-astro-cid-eoir7dmc="true" data-icon="mingcute:comment-line">   <symbol id="ai:mingcute:comment-line"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h.5a.5.5 0 0 1 .5.5v2a.25.25 0 0 0 .4.2l.1-.075M14.638 18H11a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-.5a.5.5 0 0 0-.5.5v1.466a.25.25 0 0 1-.41.192l-2.312-1.926a1 1 0 0 0-.64-.232"/></symbol><use href="#ai:mingcute:comment-line"></use>  </svg> </button> </div> <script>
-  window.scrollToCommentSection = function () {
-    const commentSection = document.getElementById("post-comments");
-    if (!commentSection) return;
+		</script><script defer src="https://stats.metamiku.com/script.js" data-website-id="ed71703e-e6e3-4050-bfe4-f3b7dd60fc0c" data-domains="metamiku.com" data-auto-pageview="false" data-exclude-search="true" data-exclude-hash="true" data-track-outbound-links="true"></script> <script type="module" src="/_astro/Analytics.astro_astro_type_script_index_0_lang.d_QnEWk2.js"></script><link rel="stylesheet" href="/_astro/Base.BD2YexMY.css"></head> <body>   <div class="backdrop" aria-hidden="true"> <div class="fixed inset-0 z-0 pointer-events-none bg-paper"><div class="mm-paper-stage" aria-hidden="true"><div class="mm-paper-sheet" style="--x:-3.756;--y:1.641;--z:-2.232;--rx:-150.38deg;--ry:-106.35deg;--rz:-99.22deg;--spin-dir:1;--spin-dur:268.4s;--bob-dur:15.25s;--bob-delay:-17.00s"><svg viewBox="-25 -35 50 70" aria-hidden="true"><g stroke="#6b6878" stroke-opacity="0.45"><line x1="-21.25" x2="21.25" y1="-16.8" y2="-16.8"></line><line x1="-21.25" x2="21.25" y1="-9.8" y2="-9.8"></line><line x1="-21.25" x2="21.25" y1="-2.8" y2="-2.8"></line><line x1="-21.25" x2="21.25" y1="4.2" y2="4.2"></line><line x1="-21.25" x2="21.25" y1="11.2" y2="11.2"></line></g><g transform="translate(-10 -5)" stroke="#7e6fc8" stroke-opacity="0.9" fill="none"><ellipse rx="2.75" ry="1.65" transform="rotate(21.77)"></ellipse><path d="M2.6 -0.25V-11.5L5.85 -10.25L7.1 -8L6.1 -5.5"></path></g></svg></div><div class="mm-paper-sheet" style="--x:2.814;--y:1.197;--z:-4.991;--rx:-137.00deg;--ry:-165.89deg;--rz:-53.94deg;--spin-dir:-1;--spin-dur:187.1s;--bob-dur:19.93s;--bob-delay:-8.92s"><svg viewBox="-25 -35 50 70" aria-hidden="true"><g stroke="#6b6878" stroke-opacity="0.45"><line x1="-21.25" x2="21.25" y1="-16.8" y2="-16.8"></line><line x1="-21.25" x2="21.25" y1="-9.8" y2="-9.8"></line><line x1="-21.25" x2="21.25" y1="-2.8" y2="-2.8"></line><line x1="-21.25" x2="21.25" y1="4.2" y2="4.2"></line><line x1="-21.25" x2="21.25" y1="11.2" y2="11.2"></line></g><g transform="translate(-10 2)" stroke="#7e6fc8" stroke-opacity="0.9" fill="none"><ellipse rx="2.75" ry="1.65" transform="rotate(21.77)"></ellipse><path d="M2.6 -0.25V-11.5L5.85 -10.25L7.1 -8L6.1 -5.5"></path></g></svg></div><div class="mm-paper-sheet" style="--x:2.112;--y:0.612;--z:-6.504;--rx:-101.38deg;--ry:-132.87deg;--rz:-94.37deg;--spin-dir:1;--spin-dur:214.8s;--bob-dur:13.78s;--bob-delay:-11.13s"><svg viewBox="-25 -35 50 70" aria-hidden="true"><g stroke="#6b6878" stroke-opacity="0.45"><line x1="-21.25" x2="21.25" y1="-16.8" y2="-16.8"></line><line x1="-21.25" x2="21.25" y1="-9.8" y2="-9.8"></line><line x1="-21.25" x2="21.25" y1="-2.8" y2="-2.8"></line><line x1="-21.25" x2="21.25" y1="4.2" y2="4.2"></line><line x1="-21.25" x2="21.25" y1="11.2" y2="11.2"></line></g><g transform="translate(-10 9)" stroke="#7e6fc8" stroke-opacity="0.9" fill="none"><ellipse rx="2.75" ry="1.65" transform="rotate(21.77)"></ellipse><path d="M2.6 -0.25V-11.5L5.85 -10.25L7.1 -8L6.1 -5.5"></path></g></svg></div><div class="mm-paper-sheet" style="--x:2.907;--y:1.322;--z:-3.608;--rx:-130.01deg;--ry:-26.01deg;--rz:-103.91deg;--spin-dir:1;--spin-dur:185.5s;--bob-dur:7.13s;--bob-delay:-9.93s"><svg viewBox="-25 -35 50 70" aria-hidden="true"><g stroke="#6b6878" stroke-opacity="0.45"><line x1="-21.25" x2="21.25" y1="-16.8" y2="-16.8"></line><line x1="-21.25" x2="21.25" y1="-9.8" y2="-9.8"></line><line x1="-21.25" x2="21.25" y1="-2.8" y2="-2.8"></line><line x1="-21.25" x2="21.25" y1="4.2" y2="4.2"></line><line x1="-21.25" x2="21.25" y1="11.2" y2="11.2"></line></g><g transform="translate(-10 16)" stroke="#7e6fc8" stroke-opacity="0.9" fill="none"><ellipse rx="2.75" ry="1.65" transform="rotate(21.77)"></ellipse><path d="M2.6 -0.25V-11.5L5.85 -10.25L7.1 -8L6.1 -5.5"></path></g></svg></div><div class="mm-paper-sheet" style="--x:-0.596;--y:-3.015;--z:-5.391;--rx:-126.20deg;--ry:-154.08deg;--rz:-53.75deg;--spin-dir:-1;--spin-dur:298.4s;--bob-dur:19.18s;--bob-delay:-16.13s"><svg viewBox="-25 -35 50 70" aria-hidden="true"><g stroke="#6b6878" stroke-opacity="0.45"><line x1="-21.25" x2="21.25" y1="-16.8" y2="-16.8"></line><line x1="-21.25" x2="21.25" y1="-9.8" y2="-9.8"></line><line x1="-21.25" x2="21.25" y1="-2.8" y2="-2.8"></line><line x1="-21.25" x2="21.25" y1="4.2" y2="4.2"></line><line x1="-21.25" x2="21.25" y1="11.2" y2="11.2"></line></g><g transform="translate(-10 -5)" stroke="#7e6fc8" stroke-opacity="0.9" fill="none"><ellipse rx="2.75" ry="1.65" transform="rotate(21.77)"></ellipse><path d="M2.6 -0.25V-11.5L5.85 -10.25L7.1 -8L6.1 -5.5"></path></g></svg></div><div class="mm-paper-sheet" style="--x:-6.177;--y:-1.207;--z:-5.531;--rx:-152.57deg;--ry:-136.98deg;--rz:-70.67deg;--spin-dir:-1;--spin-dur:238.1s;--bob-dur:12.20s;--bob-delay:-15.95s"><svg viewBox="-25 -35 50 70" aria-hidden="true"><g stroke="#6b6878" stroke-opacity="0.45"><line x1="-21.25" x2="21.25" y1="-16.8" y2="-16.8"></line><line x1="-21.25" x2="21.25" y1="-9.8" y2="-9.8"></line><line x1="-21.25" x2="21.25" y1="-2.8" y2="-2.8"></line><line x1="-21.25" x2="21.25" y1="4.2" y2="4.2"></line><line x1="-21.25" x2="21.25" y1="11.2" y2="11.2"></line></g><g transform="translate(-10 2)" stroke="#7e6fc8" stroke-opacity="0.9" fill="none"><ellipse rx="2.75" ry="1.65" transform="rotate(21.77)"></ellipse><path d="M2.6 -0.25V-11.5L5.85 -10.25L7.1 -8L6.1 -5.5"></path></g></svg></div><div class="mm-paper-sheet" style="--x:-0.421;--y:3.443;--z:-4.696;--rx:-126.20deg;--ry:-139.39deg;--rz:-144.83deg;--spin-dir:-1;--spin-dur:482.9s;--bob-dur:16.64s;--bob-delay:-26.88s"><svg viewBox="-25 -35 50 70" aria-hidden="true"><g stroke="#6b6878" stroke-opacity="0.45"><line x1="-21.25" x2="21.25" y1="-16.8" y2="-16.8"></line><line x1="-21.25" x2="21.25" y1="-9.8" y2="-9.8"></line><line x1="-21.25" x2="21.25" y1="-2.8" y2="-2.8"></line><line x1="-21.25" x2="21.25" y1="4.2" y2="4.2"></line><line x1="-21.25" x2="21.25" y1="11.2" y2="11.2"></line></g><g transform="translate(-10 9)" stroke="#7e6fc8" stroke-opacity="0.9" fill="none"><ellipse rx="2.75" ry="1.65" transform="rotate(21.77)"></ellipse><path d="M2.6 -0.25V-11.5L5.85 -10.25L7.1 -8L6.1 -5.5"></path></g></svg></div><div class="mm-paper-sheet" style="--x:-3.139;--y:-0.146;--z:-2.096;--rx:-160.46deg;--ry:-44.75deg;--rz:-46.27deg;--spin-dir:-1;--spin-dur:228.5s;--bob-dur:7.29s;--bob-delay:-11.04s"><svg viewBox="-25 -35 50 70" aria-hidden="true"><g stroke="#6b6878" stroke-opacity="0.45"><line x1="-21.25" x2="21.25" y1="-16.8" y2="-16.8"></line><line x1="-21.25" x2="21.25" y1="-9.8" y2="-9.8"></line><line x1="-21.25" x2="21.25" y1="-2.8" y2="-2.8"></line><line x1="-21.25" x2="21.25" y1="4.2" y2="4.2"></line><line x1="-21.25" x2="21.25" y1="11.2" y2="11.2"></line></g><g transform="translate(-10 16)" stroke="#7e6fc8" stroke-opacity="0.9" fill="none"><ellipse rx="2.75" ry="1.65" transform="rotate(21.77)"></ellipse><path d="M2.6 -0.25V-11.5L5.85 -10.25L7.1 -8L6.1 -5.5"></path></g></svg></div><div class="mm-paper-sheet" style="--x:0.050;--y:-0.437;--z:-3.796;--rx:-163.89deg;--ry:-39.32deg;--rz:-70.46deg;--spin-dir:-1;--spin-dur:304.1s;--bob-dur:7.35s;--bob-delay:-1.88s"><svg viewBox="-25 -35 50 70" aria-hidden="true"><g stroke="#6b6878" stroke-opacity="0.45"><line x1="-21.25" x2="21.25" y1="-16.8" y2="-16.8"></line><line x1="-21.25" x2="21.25" y1="-9.8" y2="-9.8"></line><line x1="-21.25" x2="21.25" y1="-2.8" y2="-2.8"></line><line x1="-21.25" x2="21.25" y1="4.2" y2="4.2"></line><line x1="-21.25" x2="21.25" y1="11.2" y2="11.2"></line></g><g transform="translate(-10 -5)" stroke="#7e6fc8" stroke-opacity="0.9" fill="none"><ellipse rx="2.75" ry="1.65" transform="rotate(21.77)"></ellipse><path d="M2.6 -0.25V-11.5L5.85 -10.25L7.1 -8L6.1 -5.5"></path></g></svg></div><div class="mm-paper-sheet" style="--x:-3.162;--y:-3.288;--z:-6.162;--rx:-177.10deg;--ry:-13.23deg;--rz:-177.85deg;--spin-dir:1;--spin-dur:239.2s;--bob-dur:7.95s;--bob-delay:-0.73s"><svg viewBox="-25 -35 50 70" aria-hidden="true"><g stroke="#6b6878" stroke-opacity="0.45"><line x1="-21.25" x2="21.25" y1="-16.8" y2="-16.8"></line><line x1="-21.25" x2="21.25" y1="-9.8" y2="-9.8"></line><line x1="-21.25" x2="21.25" y1="-2.8" y2="-2.8"></line><line x1="-21.25" x2="21.25" y1="4.2" y2="4.2"></line><line x1="-21.25" x2="21.25" y1="11.2" y2="11.2"></line></g><g transform="translate(-10 2)" stroke="#7e6fc8" stroke-opacity="0.9" fill="none"><ellipse rx="2.75" ry="1.65" transform="rotate(21.77)"></ellipse><path d="M2.6 -0.25V-11.5L5.85 -10.25L7.1 -8L6.1 -5.5"></path></g></svg></div><div class="mm-paper-sheet" style="--x:-5.931;--y:-2.567;--z:-6.493;--rx:-170.54deg;--ry:-160.44deg;--rz:-136.20deg;--spin-dir:1;--spin-dur:232.5s;--bob-dur:7.12s;--bob-delay:-10.46s"><svg viewBox="-25 -35 50 70" aria-hidden="true"><g stroke="#6b6878" stroke-opacity="0.45"><line x1="-21.25" x2="21.25" y1="-16.8" y2="-16.8"></line><line x1="-21.25" x2="21.25" y1="-9.8" y2="-9.8"></line><line x1="-21.25" x2="21.25" y1="-2.8" y2="-2.8"></line><line x1="-21.25" x2="21.25" y1="4.2" y2="4.2"></line><line x1="-21.25" x2="21.25" y1="11.2" y2="11.2"></line></g><g transform="translate(-10 9)" stroke="#7e6fc8" stroke-opacity="0.9" fill="none"><ellipse rx="2.75" ry="1.65" transform="rotate(21.77)"></ellipse><path d="M2.6 -0.25V-11.5L5.85 -10.25L7.1 -8L6.1 -5.5"></path></g></svg></div><div class="mm-paper-sheet" style="--x:-4.927;--y:-0.541;--z:-3.738;--rx:-24.25deg;--ry:-108.33deg;--rz:-24.57deg;--spin-dir:1;--spin-dur:282.0s;--bob-dur:7.15s;--bob-delay:-10.69s"><svg viewBox="-25 -35 50 70" aria-hidden="true"><g stroke="#6b6878" stroke-opacity="0.45"><line x1="-21.25" x2="21.25" y1="-16.8" y2="-16.8"></line><line x1="-21.25" x2="21.25" y1="-9.8" y2="-9.8"></line><line x1="-21.25" x2="21.25" y1="-2.8" y2="-2.8"></line><line x1="-21.25" x2="21.25" y1="4.2" y2="4.2"></line><line x1="-21.25" x2="21.25" y1="11.2" y2="11.2"></line></g><g transform="translate(-10 16)" stroke="#7e6fc8" stroke-opacity="0.9" fill="none"><ellipse rx="2.75" ry="1.65" transform="rotate(21.77)"></ellipse><path d="M2.6 -0.25V-11.5L5.85 -10.25L7.1 -8L6.1 -5.5"></path></g></svg></div><div class="mm-paper-sheet" style="--x:2.837;--y:-2.198;--z:-4.811;--rx:-126.31deg;--ry:-26.28deg;--rz:-37.41deg;--spin-dir:-1;--spin-dur:230.9s;--bob-dur:9.46s;--bob-delay:-16.79s"><svg viewBox="-25 -35 50 70" aria-hidden="true"><g stroke="#6b6878" stroke-opacity="0.45"><line x1="-21.25" x2="21.25" y1="-16.8" y2="-16.8"></line><line x1="-21.25" x2="21.25" y1="-9.8" y2="-9.8"></line><line x1="-21.25" x2="21.25" y1="-2.8" y2="-2.8"></line><line x1="-21.25" x2="21.25" y1="4.2" y2="4.2"></line><line x1="-21.25" x2="21.25" y1="11.2" y2="11.2"></line></g><g transform="translate(-10 -5)" stroke="#7e6fc8" stroke-opacity="0.9" fill="none"><ellipse rx="2.75" ry="1.65" transform="rotate(21.77)"></ellipse><path d="M2.6 -0.25V-11.5L5.85 -10.25L7.1 -8L6.1 -5.5"></path></g></svg></div><div class="mm-paper-sheet" style="--x:1.154;--y:3.075;--z:-2.275;--rx:-132.77deg;--ry:-39.76deg;--rz:-87.88deg;--spin-dir:1;--spin-dur:261.0s;--bob-dur:15.87s;--bob-delay:-11.04s"><svg viewBox="-25 -35 50 70" aria-hidden="true"><g stroke="#6b6878" stroke-opacity="0.45"><line x1="-21.25" x2="21.25" y1="-16.8" y2="-16.8"></line><line x1="-21.25" x2="21.25" y1="-9.8" y2="-9.8"></line><line x1="-21.25" x2="21.25" y1="-2.8" y2="-2.8"></line><line x1="-21.25" x2="21.25" y1="4.2" y2="4.2"></line><line x1="-21.25" x2="21.25" y1="11.2" y2="11.2"></line></g><g transform="translate(-10 2)" stroke="#7e6fc8" stroke-opacity="0.9" fill="none"><ellipse rx="2.75" ry="1.65" transform="rotate(21.77)"></ellipse><path d="M2.6 -0.25V-11.5L5.85 -10.25L7.1 -8L6.1 -5.5"></path></g></svg></div><div class="mm-paper-sheet" style="--x:3.797;--y:-2.175;--z:-2.559;--rx:-43.76deg;--ry:-58.53deg;--rz:-79.36deg;--spin-dir:1;--spin-dur:294.0s;--bob-dur:12.56s;--bob-delay:-21.63s"><svg viewBox="-25 -35 50 70" aria-hidden="true"><g stroke="#6b6878" stroke-opacity="0.45"><line x1="-21.25" x2="21.25" y1="-16.8" y2="-16.8"></line><line x1="-21.25" x2="21.25" y1="-9.8" y2="-9.8"></line><line x1="-21.25" x2="21.25" y1="-2.8" y2="-2.8"></line><line x1="-21.25" x2="21.25" y1="4.2" y2="4.2"></line><line x1="-21.25" x2="21.25" y1="11.2" y2="11.2"></line></g><g transform="translate(-10 9)" stroke="#7e6fc8" stroke-opacity="0.9" fill="none"><ellipse rx="2.75" ry="1.65" transform="rotate(21.77)"></ellipse><path d="M2.6 -0.25V-11.5L5.85 -10.25L7.1 -8L6.1 -5.5"></path></g></svg></div><div class="mm-paper-sheet" style="--x:-0.059;--y:1.449;--z:-5.413;--rx:-38.51deg;--ry:-55.55deg;--rz:-57.11deg;--spin-dir:-1;--spin-dur:446.3s;--bob-dur:7.67s;--bob-delay:-14.13s"><svg viewBox="-25 -35 50 70" aria-hidden="true"><g stroke="#6b6878" stroke-opacity="0.45"><line x1="-21.25" x2="21.25" y1="-16.8" y2="-16.8"></line><line x1="-21.25" x2="21.25" y1="-9.8" y2="-9.8"></line><line x1="-21.25" x2="21.25" y1="-2.8" y2="-2.8"></line><line x1="-21.25" x2="21.25" y1="4.2" y2="4.2"></line><line x1="-21.25" x2="21.25" y1="11.2" y2="11.2"></line></g><g transform="translate(-10 16)" stroke="#7e6fc8" stroke-opacity="0.9" fill="none"><ellipse rx="2.75" ry="1.65" transform="rotate(21.77)"></ellipse><path d="M2.6 -0.25V-11.5L5.85 -10.25L7.1 -8L6.1 -5.5"></path></g></svg></div><div class="mm-paper-sheet" style="--x:-4.552;--y:-1.755;--z:-6.563;--rx:-172.70deg;--ry:-143.23deg;--rz:-81.49deg;--spin-dir:-1;--spin-dur:282.5s;--bob-dur:12.79s;--bob-delay:-19.91s"><svg viewBox="-25 -35 50 70" aria-hidden="true"><g stroke="#6b6878" stroke-opacity="0.45"><line x1="-21.25" x2="21.25" y1="-16.8" y2="-16.8"></line><line x1="-21.25" x2="21.25" y1="-9.8" y2="-9.8"></line><line x1="-21.25" x2="21.25" y1="-2.8" y2="-2.8"></line><line x1="-21.25" x2="21.25" y1="4.2" y2="4.2"></line><line x1="-21.25" x2="21.25" y1="11.2" y2="11.2"></line></g><g transform="translate(-10 -5)" stroke="#7e6fc8" stroke-opacity="0.9" fill="none"><ellipse rx="2.75" ry="1.65" transform="rotate(21.77)"></ellipse><path d="M2.6 -0.25V-11.5L5.85 -10.25L7.1 -8L6.1 -5.5"></path></g></svg></div><div class="mm-paper-sheet" style="--x:-0.863;--y:0.432;--z:-5.672;--rx:-84.40deg;--ry:-152.36deg;--rz:-92.58deg;--spin-dir:-1;--spin-dur:313.3s;--bob-dur:16.31s;--bob-delay:-7.77s"><svg viewBox="-25 -35 50 70" aria-hidden="true"><g stroke="#6b6878" stroke-opacity="0.45"><line x1="-21.25" x2="21.25" y1="-16.8" y2="-16.8"></line><line x1="-21.25" x2="21.25" y1="-9.8" y2="-9.8"></line><line x1="-21.25" x2="21.25" y1="-2.8" y2="-2.8"></line><line x1="-21.25" x2="21.25" y1="4.2" y2="4.2"></line><line x1="-21.25" x2="21.25" y1="11.2" y2="11.2"></line></g><g transform="translate(-10 2)" stroke="#7e6fc8" stroke-opacity="0.9" fill="none"><ellipse rx="2.75" ry="1.65" transform="rotate(21.77)"></ellipse><path d="M2.6 -0.25V-11.5L5.85 -10.25L7.1 -8L6.1 -5.5"></path></g></svg></div><div class="mm-paper-sheet" style="--x:-2.677;--y:1.343;--z:-2.252;--rx:-22.58deg;--ry:-128.97deg;--rz:-89.27deg;--spin-dir:-1;--spin-dur:290.9s;--bob-dur:10.92s;--bob-delay:-5.10s"><svg viewBox="-25 -35 50 70" aria-hidden="true"><g stroke="#6b6878" stroke-opacity="0.45"><line x1="-21.25" x2="21.25" y1="-16.8" y2="-16.8"></line><line x1="-21.25" x2="21.25" y1="-9.8" y2="-9.8"></line><line x1="-21.25" x2="21.25" y1="-2.8" y2="-2.8"></line><line x1="-21.25" x2="21.25" y1="4.2" y2="4.2"></line><line x1="-21.25" x2="21.25" y1="11.2" y2="11.2"></line></g><g transform="translate(-10 9)" stroke="#7e6fc8" stroke-opacity="0.9" fill="none"><ellipse rx="2.75" ry="1.65" transform="rotate(21.77)"></ellipse><path d="M2.6 -0.25V-11.5L5.85 -10.25L7.1 -8L6.1 -5.5"></path></g></svg></div><div class="mm-paper-sheet" style="--x:6.318;--y:-3.833;--z:-3.354;--rx:-96.45deg;--ry:-133.85deg;--rz:-169.24deg;--spin-dir:-1;--spin-dur:206.6s;--bob-dur:8.47s;--bob-delay:-0.88s"><svg viewBox="-25 -35 50 70" aria-hidden="true"><g stroke="#6b6878" stroke-opacity="0.45"><line x1="-21.25" x2="21.25" y1="-16.8" y2="-16.8"></line><line x1="-21.25" x2="21.25" y1="-9.8" y2="-9.8"></line><line x1="-21.25" x2="21.25" y1="-2.8" y2="-2.8"></line><line x1="-21.25" x2="21.25" y1="4.2" y2="4.2"></line><line x1="-21.25" x2="21.25" y1="11.2" y2="11.2"></line></g><g transform="translate(-10 16)" stroke="#7e6fc8" stroke-opacity="0.9" fill="none"><ellipse rx="2.75" ry="1.65" transform="rotate(21.77)"></ellipse><path d="M2.6 -0.25V-11.5L5.85 -10.25L7.1 -8L6.1 -5.5"></path></g></svg></div><div class="mm-paper-sheet" style="--x:4.146;--y:2.706;--z:-6.795;--rx:-102.27deg;--ry:-28.69deg;--rz:-86.12deg;--spin-dir:-1;--spin-dur:327.8s;--bob-dur:7.89s;--bob-delay:-12.16s"><svg viewBox="-25 -35 50 70" aria-hidden="true"><g stroke="#6b6878" stroke-opacity="0.45"><line x1="-21.25" x2="21.25" y1="-16.8" y2="-16.8"></line><line x1="-21.25" x2="21.25" y1="-9.8" y2="-9.8"></line><line x1="-21.25" x2="21.25" y1="-2.8" y2="-2.8"></line><line x1="-21.25" x2="21.25" y1="4.2" y2="4.2"></line><line x1="-21.25" x2="21.25" y1="11.2" y2="11.2"></line></g><g transform="translate(-10 -5)" stroke="#7e6fc8" stroke-opacity="0.9" fill="none"><ellipse rx="2.75" ry="1.65" transform="rotate(21.77)"></ellipse><path d="M2.6 -0.25V-11.5L5.85 -10.25L7.1 -8L6.1 -5.5"></path></g></svg></div><div class="mm-paper-sheet" style="--x:-0.073;--y:-1.983;--z:-2.247;--rx:-153.84deg;--ry:-2.39deg;--rz:-174.53deg;--spin-dir:1;--spin-dur:190.4s;--bob-dur:11.48s;--bob-delay:-12.84s"><svg viewBox="-25 -35 50 70" aria-hidden="true"><g stroke="#6b6878" stroke-opacity="0.45"><line x1="-21.25" x2="21.25" y1="-16.8" y2="-16.8"></line><line x1="-21.25" x2="21.25" y1="-9.8" y2="-9.8"></line><line x1="-21.25" x2="21.25" y1="-2.8" y2="-2.8"></line><line x1="-21.25" x2="21.25" y1="4.2" y2="4.2"></line><line x1="-21.25" x2="21.25" y1="11.2" y2="11.2"></line></g><g transform="translate(-10 2)" stroke="#7e6fc8" stroke-opacity="0.9" fill="none"><ellipse rx="2.75" ry="1.65" transform="rotate(21.77)"></ellipse><path d="M2.6 -0.25V-11.5L5.85 -10.25L7.1 -8L6.1 -5.5"></path></g></svg></div></div><div class="absolute inset-0" style="background:radial-gradient(ellipse at center, rgba(246,244,238,0.2) 0%, rgba(246,244,238,0.85) 75%)"></div><div class="absolute inset-0 grid-overlay opacity-40"></div></div> </div> <header class="site-header" data-fade data-chrome> <a href="/" class="site-brand" aria-label="MetaMiku 首页">METAMIKU</a> <nav class="site-nav" aria-label="主导航"> <a href="/" class="nav-home"> HOME </a><a href="/archive/"> NOTES </a><a href="/search/" aria-current="page"> SEARCH </a><a href="https://github.com/MetaMikuAI/" target="_blank" rel="noreferrer"> GITHUB </a> </nav> <div class="site-clock" data-clock="{h}:{m} · Nightcord" aria-hidden="true">
+&nbsp;
+</div> </header>  <main class="page"> <header class="page-intro"> <span class="eyebrow">// search — find a note</span> <h1>Search.</h1>  </header> <form class="mt-10" role="search" action="/search/" data-search-form> <label class="eyebrow block mb-3" for="search-input">KEYWORDS</label> <input id="search-input" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="il2cpp, Coppersmith, 逆向 …" class="w-full border-0 border-b border-ink/25 bg-transparent pb-3 font-display text-[1.75rem] md:text-[2.25rem] text-ink placeholder:text-mute/50 focus:border-accent focus:outline-none transition-colors"> </form> <p class="eyebrow mt-6 min-h-4" data-search-status aria-live="polite"></p> <ol class="mt-4" data-search-results></ol> </main>  <footer class="site-footer"> <nav aria-label="页脚"> <a href="/rss.xml">RSS</a> <a href="https://github.com/MetaMikuAI/" target="_blank" rel="noreferrer">GITHUB</a> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noreferrer">CC BY-NC-SA 4.0</a> </nav> <p>© 2024 — 2026 METAMIKU</p> <p>STILL 25 : 00 SOMEWHERE.</p> </footer> <div class="chrome-corner" data-chrome>  <button type="button" class="chip-btn" data-scene-toggle aria-label="切换 3D 场景" title="切换 3D 场景">
+3D · <span class="scene-on">ON</span><span class="scene-off">OFF</span> </button> <div class="corner-clock" data-clock="［ MetaMiku · {h} : {m} ］" aria-hidden="true">
+&nbsp;
+</div> </div> <script type="module" src="/_astro/Chrome.astro_astro_type_script_index_0_lang.4I68PUHk.js"></script>  <div class="paper-grain" aria-hidden="true"></div> <div class="myspine-spine-widget" aria-hidden="true"></div><script>(function(){const runtimeConfig = {"spineDir":"/spine_models/","models":[{"name":"miku_night/","skin":"default","atlas":"sekai.atlas","skeleton":"sekai.skel"}],"styles":{"widget":{"width":"200px","height":"200px","left":"10px","bottom":"10px"},"voiceText":{"color":"#e6e6e6"}},"behaviors":{"start":{"animation":"n_general_walk_01_f","voice":"","text":"Ohhhhh好耶"},"idle":{"maxMinutes":1,"animations":[{"name":"w_pure_joy02_f","loop":false},{"name":"w_pure_joy02_f","loop":false}],"voices":[{"voice":"","text":"不买立省百分百"}]},"interact":{"maxPlaySec":3,"animations":[{"name":"w_pure_joy02_f","loop":false},{"name":"w_cute_doubt01_f","loop":false},{"name":"w_cute_listen01_f","loop":false}],"voices":[{"voice":"","text":"既见未来，为何不buy"}]}},"zIndex":999999};
 
-    commentSection.scrollIntoView({
-      behavior: "smooth",
-      block: "start",
-    });
-  };
+				(() => {
+					const scripts = [
+						"/js/myspine/spine-widget.js",
+						"/js/myspine/spine-skeleton-binary.js",
+						"/js/myspine/myspine.js",
+					];
+					const load = (src) =>
+						new Promise((resolve, reject) => {
+							const script = document.createElement("script");
+							script.src = src;
+							script.async = false;
+							script.onload = resolve;
+							script.onerror = () => reject(new Error(`Failed to load ${src}`));
+							document.body.appendChild(script);
+						});
 
-  function updateCommentButtonVisibility() {
-    const btn = document.getElementById("back-to-comment-btn");
-    const commentSection = document.getElementById("post-comments");
-    if (!btn) return;
+					const init = async () => {
+						if (window.mySpineInitialized) return;
+						try {
+							for (const src of scripts) await load(src);
+							if (typeof MySpine !== "function") return;
+							window.mySpineInstance = new MySpine(runtimeConfig);
+							window.mySpineInitialized = true;
+							sessionStorage.setItem("metamiku-spine-seen", "1");
+						} catch (error) {
+							console.error("[MySpine]", error);
+						}
+					};
 
-    // No comment section on current page: keep hidden.
-    if (!commentSection) {
-      btn.style.display = "none";
-      btn.classList.add("hide");
-      return;
-    }
+					let seen = false;
+					try {
+						seen = sessionStorage.getItem("metamiku-spine-seen") === "1";
+					} catch {}
+					const schedule = () =>
+						seen
+							? init()
+							: "requestIdleCallback" in window
+								? requestIdleCallback(init, { timeout: 4000 })
+								: setTimeout(init, 1500);
 
-    btn.style.display = "";
-    btn.classList.remove("hide");
-  }
-
-  updateCommentButtonVisibility();
-  setTimeout(updateCommentButtonVisibility, 0);
-  requestAnimationFrame(updateCommentButtonVisibility);
-
-  document.addEventListener("astro:page-load", updateCommentButtonVisibility);
-  document.addEventListener("swup:contentReplaced", updateCommentButtonVisibility);
-  document.addEventListener("swup:enable", updateCommentButtonVisibility);
-</script> <div id="back-to-home-btn" class="floating-btn hide card-base flex items-center rounded-2xl overflow-hidden transition" onclick="backToHome()" data-astro-cid-eoir7dmc> <button aria-label="主页" class="h-full w-full rounded-2xl" data-astro-cid-eoir7dmc> <svg width="1em" height="1em" viewBox="0 0 24 24" class="mx-auto" data-astro-cid-eoir7dmc="true" data-icon="material-symbols:home-outline-rounded">   <symbol id="ai:material-symbols:home-outline-rounded"><path fill="currentColor" d="M6 19h3v-5q0-.425.288-.712T10 13h4q.425 0 .713.288T15 14v5h3v-9l-6-4.5L6 10zm-2 0v-9q0-.475.213-.9t.587-.7l6-4.5q.525-.4 1.2-.4t1.2.4l6 4.5q.375.275.588.7T20 10v9q0 .825-.588 1.413T18 21h-4q-.425 0-.712-.288T13 20v-5h-2v5q0 .425-.288.713T10 21H6q-.825 0-1.412-.587T4 19m8-6.75"/></symbol><use href="#ai:material-symbols:home-outline-rounded"></use>  </svg> </button> </div> <script>(function(){const homeUrl = "/";
-
-  window.backToHome = function() {
-    const url = homeUrl;
-    if (window.swup) {
-      window.swup.navigate(url);
-    } else {
-      window.location.href = url;
-    }
-  };
-})();</script> <script>(function(){const homeUrl = "/";
-
-  function updateBackToHomeVisibility() {
-    const btn = document.getElementById("back-to-home-btn");
-    if (!btn) return;
-
-    const path = window.location.pathname.replace(/\/$/, "") || "/";
-    const homePath = homeUrl.replace(/\/$/, "") || "/";
-    if (path === homePath) {
-      btn.classList.add("hide");
-    } else {
-      btn.classList.remove("hide");
-    }
-  }
-
-  // Initial check
-  updateBackToHomeVisibility();
-  
-  // Re-check on view transitions or swup navigation
-  document.addEventListener("astro:page-load", updateBackToHomeVisibility);
-  document.addEventListener("swup:contentReplaced", updateBackToHomeVisibility);
-})();</script> <!-- There can't be a filter on parent element, or it will break `fixed` --><div id="back-to-top-btn" class="floating-btn hide card-base flex items-center rounded-2xl overflow-hidden transition" onclick="backToTop()" data-astro-cid-eoir7dmc> <button aria-label="Back to Top" class="h-full w-full rounded-2xl" data-astro-cid-eoir7dmc> <svg width="1em" height="1em" viewBox="0 0 24 24" class="mx-auto" data-astro-cid-eoir7dmc="true" data-icon="material-symbols:keyboard-arrow-up-rounded">   <symbol id="ai:material-symbols:keyboard-arrow-up-rounded"><path fill="currentColor" d="m12 10.8l-3.9 3.9q-.275.275-.7.275t-.7-.275t-.275-.7t.275-.7l4.6-4.6q.3-.3.7-.3t.7.3l4.6 4.6q.275.275.275.7t-.275.7t-.7.275t-.7-.275z"/></symbol><use href="#ai:material-symbols:keyboard-arrow-up-rounded"></use>  </svg> </button> </div> <script>
-  function backToTop() {
-    // 直接使用原生滚动，避免OverlayScrollbars冲突
-    window.scroll({ top: 0, behavior: "smooth" });
-  }
-
-  // 响应式返回顶部按钮管理器
-  if (typeof window.BackToTopManager === "undefined") {
-    window.BackToTopManager = class BackToTopManager {
-      constructor() {
-        this.button = document.getElementById("back-to-top-btn");
-        this.init();
-      }
-
-      init() {
-        if (!this.button) return; // wrapper checks removed as it is now flexible
-
-        this.setupScrollListener();
-      }
-
-      setupScrollListener() {
-        const updateVisibility = () => {
-          const scrollTop =
-            window.pageYOffset || document.documentElement.scrollTop;
-
-          // 当滚动超过200px时显示按钮
-          if (scrollTop > 200) {
-            this.button.classList.remove("hide");
-          } else {
-            this.button.classList.add("hide");
-          }
-        };
-
-        window.addEventListener("scroll", updateVisibility, { passive: true });
-      }
-    };
-  }
-  // ... existing initialization logic ...
-  // 页面加载完成后初始化
-  document.addEventListener("DOMContentLoaded", () => {
-    new BackToTopManager();
-  });
-
-  // 如果页面已经加载完成，立即初始化
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", () => {
-      new BackToTopManager();
-    });
-  } else {
-    new BackToTopManager();
-  }
-</script> </div>  <script type="module" src="/_astro/FancyboxManager.astro_astro_type_script_index_0_lang.IFtUndd7.js"></script> <script type="module" src="/_astro/Layout.astro_astro_type_script_index_0_lang.yjkpSlSD.js"></script></body></html> <script>(function(){const scriptUrl = "/pagefind/pagefind.js";
-
-    if (!window.pagefind) {
-        async function loadPagefind() {
-            const url = scriptUrl.replace(/\/$/, "")
-            try {
-                const response = await fetch(url, { method: 'HEAD' });
-                if (response.status !== 200) {
-                    return;
-                }
-                const pagefind = await import(scriptUrl);
-                await pagefind.options({
-                    "excerptLength": 20
-                });
-                window.pagefind = pagefind;
-                document.dispatchEvent(new Event('pagefindready'));
-            } catch (error) {
-                console.warn("Pagefind script not found or failed to load.");
-                document.dispatchEvent(new Event('pagefindloaderror'));
-            }
-        }
-        loadPagefind();
-    }
-})();</script>
+					const wide = matchMedia("(min-width: 768px)");
+					if (navigator.connection?.saveData) return;
+					if (!wide.matches) {
+						wide.addEventListener("change", function onChange() {
+							if (!wide.matches) return;
+							wide.removeEventListener("change", onChange);
+							schedule();
+						});
+					} else if (seen || document.readyState === "complete") {
+						schedule();
+					} else {
+						addEventListener("load", schedule, { once: true });
+					}
+				})();
+			})();</script> </body></html> <script type="module">const n=document.querySelector("#search-input"),s=document.querySelector("[data-search-status]"),u=document.querySelector("[data-search-results]"),h=document.querySelector("[data-search-form]"),S="/pagefind/pagefind.js";let g;const d=()=>g??=import(S).then(async e=>(await e.options({excerptLength:28}),e)).catch(()=>null),c=e=>e.replace(/[&<>"]/g,t=>`&${{"&":"amp","<":"lt",">":"gt",'"':"quot"}[t]};`);function p(e,t){!u||!s||(s.textContent=t?`${e.length} RESULTS · “${t}”`:"",u.innerHTML=e.map(a=>`<li><a class="note-row" href="${c(a.url)}">
+					<time>${c(a.meta.date??"")}</time>
+					<span class="note-title">${c(a.meta.title??a.url)}</span>
+					<span class="note-desc">${a.excerpt}</span>
+				</a></li>`).join(""))}async function o(e){const t=e.trim(),a=t?`?q=${encodeURIComponent(t)}`:location.pathname;if(history.replaceState(null,"",a),!t)return p([],"");const i=await d();if(!i){s&&(s.textContent="搜索索引只在构建后的站点里可用（pnpm build）。");return}const l=await i.debouncedSearch(t);if(!l)return;const m=await Promise.all(l.results.slice(0,20).map(f=>f.data()));n?.value.trim()===t&&p(m,t)}h?.addEventListener("submit",e=>{e.preventDefault(),n&&o(n.value)});n?.addEventListener("input",()=>o(n.value));n?.addEventListener("focus",()=>d(),{once:!0});const r=new URLSearchParams(location.search).get("q")??"";n&&(n.value=r,r?o(r):n.focus({preventScroll:!0}));</script>
