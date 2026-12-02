@@ -854,6 +854,7 @@
 &lt;li&gt;&lt;code&gt;20260928&lt;/code&gt; 补充“逆向资料的组织与使用”，介绍资料整理、跨层分析与动态验证。&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;20261022&lt;/code&gt; 补充 mitm 一把梭（eMudhra 方案）&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;20261029&lt;/code&gt; 补充逆向重建（开篇）&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;20261202&lt;/code&gt; 补充逆向重建（ReSekai、剪裁项目）和 Cpp2CS attempt-12 分支&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h1&gt;第一章-学习与试错&lt;a href=&quot;#第一章-学习与试错&quot;&gt;&lt;/a&gt;&lt;/h1&gt;
 &lt;h2&gt;静态解包&lt;a href=&quot;#静态解包&quot;&gt;&lt;/a&gt;&lt;/h2&gt;
@@ -1823,7 +1824,30 @@
     D -. 洞 .-&amp;gt; H[&quot;诊断&amp;lt;br/&amp;gt;holes.txt&amp;lt;br/&amp;gt;recovery.jsonl&quot;]
     E -. 写出失败 .-&amp;gt; H
     OUT -.-&amp;gt; V[&quot;验证&amp;lt;br/&amp;gt;tests · oracle&quot;]&lt;/pre&gt;
-&lt;p&gt;这一次不是没有可能失败，但是绝对是一次突破性的进展。希望我这次能够成功吧！&lt;/p&gt;</content:encoded><category>Reverse</category><category>ProjectSekai</category></item><item><title>20250315长城杯半决赛</title><link>https://metamiku.com/posts/20250315-ccb-semifinal/</link><guid isPermaLink="true">https://metamiku.com/posts/20250315-ccb-semifinal/</guid><description>本来想认真记录并复盘的，结果实在是打得太烂了，只能以复盘+日记为主了。</description><pubDate>Tue, 18 Mar 2025 00:00:00 GMT</pubDate><content:encoded>&lt;h2&gt;前言&lt;a href=&quot;#前言&quot;&gt;&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;这一次不是没有可能失败，但是绝对是一次突破性的进展。希望我这次能够成功吧！&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;20261202&lt;/code&gt; 记&lt;/p&gt;
+&lt;p&gt;目前最好的实现是 &lt;a href=&quot;https://github.com/MetaMikuAI/Cpp2CS/tree/attempt-12&quot; target=&quot;_blank&quot;&gt;attempt-12&lt;/a&gt; 分支。虽然是为 Project Sekai 特化的，但实测在其他游戏上效果也不错，做少量针对性的修复和优化，就能用较小的精力换来较高的恢复率。&lt;/p&gt;
+&lt;p&gt;对 x86 的支持也相对不错，见朋友的 fork：&lt;a href=&quot;https://github.com/cubevlmu/Cpp2CS&quot; target=&quot;_blank&quot;&gt;cubevlmu/Cpp2CS&lt;/a&gt;。&lt;/p&gt;
+&lt;h3&gt;ReSekai&lt;a href=&quot;#resekai&quot;&gt;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;code&gt;20261202&lt;/code&gt; 记&lt;/p&gt;
+&lt;p&gt;上一节 Cpp2CS 解决的是代码，这一节介绍 &lt;a href=&quot;https://github.com/MetaSekaiLab/ReSekai&quot; target=&quot;_blank&quot;&gt;MetaSekaiLab/ReSekai&lt;/a&gt;，解决的是整个游戏：端到端的逆向导出，从 APK 直接还原成可导入的 Unity 工程。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;输入：一个 jp APK（Unity 2022.3.62f2，Android ARM64，IL2CPP，metadata v31），可选同版本的服务器资源包目录&lt;/li&gt;
+&lt;li&gt;输出：Unity 2022.3.62f2 工程目录，导入即可打开&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;APK 解析、metadata 解密、资源包读取、序列化对象重建、脚本、Shader、音频、Live2D，全部由 &lt;code&gt;resekai&lt;/code&gt; 系列命令串起来一条流水线完成，脚本部分直接复用 Cpp2CS。&lt;/p&gt;
+&lt;p&gt;序列化格式、资源包格式和 YAML 写法基于 AssetRipper 的对应实现；纹理解码用 AssetRipper.TextureDecoder，音频用 Fmod5Sharp，Live2D 的绑定路径参考 sssekai 和 mos9527 的笔记。依赖和许可证都列在仓库 README 中。&lt;/p&gt;
+&lt;p&gt;对于 jp-7.1.0，已经可以一把梭，按 README 跑完即可得到可直接打开工程的完整产物。&lt;/p&gt;
+&lt;h3&gt;ReSekai 的剪裁&lt;a href=&quot;#resekai-的剪裁&quot;&gt;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;code&gt;20261202&lt;/code&gt; 记&lt;/p&gt;
+&lt;p&gt;ReSekai 导出的工程本身就能直接跑。按用途裁掉不需要的系统，补上入口和少量专用逻辑，就能得到独立的成品应用。目前有四个：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/StarMoe-org/SekaiGacha&quot; target=&quot;_blank&quot;&gt;SekaiGacha&lt;/a&gt;：最小抽卡渲染工程。启动自动十连，只播放 3D 演出、卡牌和语音，结束停在最后一张。&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/StarMoe-org/SekaiVL&quot; target=&quot;_blank&quot;&gt;SekaiVL&lt;/a&gt;：虚拟 Live 播放器。选场次、下载资源后播放，支持自由机位、章节跳转、录制和 HTTP 远程控制；Windows 用 Mono，Android 用 IL2CPP。&lt;/li&gt;
+&lt;li&gt;SekaiMV：MV 播放器。移植了 VL 的播放器能力，支持音乐版本选择、换装、自由镜头、录制和远程控制。&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/StarMoe-org/SekaiCP&quot; target=&quot;_blank&quot;&gt;SekaiCP&lt;/a&gt;：名片工具。支持账号导入、名片查看与编辑、称号等级/尺寸选择，带 HTTP 和 MCP 远程控制。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;四个项目共用同一份 ReSekai 导出产物，区别只在于裁掉哪些系统、保留哪些入口、补什么交互。&lt;/p&gt;</content:encoded><category>Reverse</category><category>ProjectSekai</category></item><item><title>20250315长城杯半决赛</title><link>https://metamiku.com/posts/20250315-ccb-semifinal/</link><guid isPermaLink="true">https://metamiku.com/posts/20250315-ccb-semifinal/</guid><description>本来想认真记录并复盘的，结果实在是打得太烂了，只能以复盘+日记为主了。</description><pubDate>Tue, 18 Mar 2025 00:00:00 GMT</pubDate><content:encoded>&lt;h2&gt;前言&lt;a href=&quot;#前言&quot;&gt;&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;本来想认真记录并复盘的，结果实在是打得太烂了，只能以复盘+日记为主了。&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h2&gt;WP 整理&lt;a href=&quot;#wp-整理&quot;&gt;&lt;/a&gt;&lt;/h2&gt;
