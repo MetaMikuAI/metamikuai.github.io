@@ -2046,8 +2046,10 @@
 &lt;li&gt;输入来源对账：正常触摸先经过 Java 层的 &lt;code&gt;MotionEvent&lt;/code&gt;，再由 Unity 转进 Input System；这个样本的打歌触点直接从 &lt;code&gt;QueueInputEvent&lt;/code&gt; 入队，Java 层没有对应事件。演奏中统计两边的触点数，出现大量没有对应 &lt;code&gt;MotionEvent&lt;/code&gt; 的触点，就是注入。&lt;/li&gt;
 &lt;/ol&gt;
 &lt;h4&gt;争议：关于「抄袭」的说法&lt;a href=&quot;#争议关于抄袭的说法&quot;&gt;&lt;/a&gt;&lt;/h4&gt;
-&lt;p&gt;MikuAPCL 的作者在评论区表示，脚本被拿去卖钱，被内置在 Sunny 的第三方包体内，因此后续不再更新：&lt;/p&gt;
-&lt;figure&gt;&lt;img alt=&quot;MikuAPCL 作者在评论区的说明&quot; loading=&quot;lazy&quot; width=&quot;900&quot; height=&quot;322&quot; src=&quot;/_astro/blue-team-mikuapcl-claim.DwUOn7bX_1FLXA1.webp&quot; srcset=&quot;/_astro/blue-team-mikuapcl-claim.DwUOn7bX_ICjT8.webp 640w, /_astro/blue-team-mikuapcl-claim.DwUOn7bX_12lrGC.webp 750w, /_astro/blue-team-mikuapcl-claim.DwUOn7bX_Z6Cufx.webp 828w, /_astro/blue-team-mikuapcl-claim.DwUOn7bX_1FLXA1.webp 900w&quot; /&gt;&lt;figcaption&gt;MikuAPCL 作者在评论区的说明&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;MikuAPCL 的作者在评论区表示：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;因为发现脚本被拿去卖钱 被内置在闲鱼商家Sunny音游研习社的第三方包体内 所以后续不再更新&lt;/p&gt;
+&lt;/blockquote&gt;
 &lt;p&gt;就这个样本而言，没有找到证据，两者是完全不同的技术路线：&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;包体：与官方包相比，新增的只有 &lt;code&gt;classes10.dex&lt;/code&gt;、&lt;code&gt;libpjsk_direct.so&lt;/code&gt;、两个 json、卖家头像和网络安全配置，没有 Python 脚本，也没有 MikuAPCL 的任何组件。&lt;/li&gt;
